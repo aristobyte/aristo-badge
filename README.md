@@ -19,7 +19,7 @@ Pick a template URL, add your values, and drop the SVG into any README.
   <img src="https://img.shields.io/github/stars/aristobyte/aristo-badges?style=for-the-badge" alt="GitHub stars" />
   <img src="https://img.shields.io/github/issues/aristobyte/aristo-badges?style=for-the-badge" alt="Open issues" />
   <img src="https://img.shields.io/github/issues-pr/aristobyte/aristo-badges?style=for-the-badge" alt="Open PRs" />
-  <img src="https://img.shields.io/github/license/aristobyte/aristo-badges?style=for-the-badge" alt="License" />
+  <img src="https://img.shields.io/github/license/aristobyte/aristo-badge?style=for-the-badge" alt="License" />
   <img src="https://img.shields.io/badge/Docs-badges.aristobyte.com-0ea5e9?style=for-the-badge" alt="Docs" />
   <img src="https://img.shields.io/badge/Node-20+-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js >=20" />
   <img src="https://img.shields.io/badge/NPM-10+-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="NPM >=10" />
