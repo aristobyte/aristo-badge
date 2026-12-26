@@ -17,4 +17,4 @@ Focus on constructive feedback.
 ## Enforcement
 
 If you witness or experience unacceptable behavior, please report it via:
-security@aristobyte.com
+conduct@aristobyte.com
